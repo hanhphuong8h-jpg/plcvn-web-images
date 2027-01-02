@@ -1,0 +1,19 @@
+{
+ "type": "page",
+ "update_id": 25344,
+ "featured": "f1",
+ "images": [
+  {
+   "key": "f1",
+   "id": 25347,
+   "url": "https://plcvietnam-group.com/wp-content/uploads/2027/01/managerfarm-phan-mem-giam-sat-silo-cam.jpg"
+  }
+ ],
+ "edits": [
+  {
+   "page": 25344,
+   "find": "<iframe id=\"mf-demo\"",
+   "replace": "<script data-no-optimize=\"1\">(function(){var b=\"https://hanhphuong8h-jpg.github.io/plcvn-web-images/managerfarm/\";document.querySelectorAll('link[rel~=\"icon\"],link[rel=\"apple-touch-icon\"]').forEach(function(e){e.remove()});[[\"icon\",\"favicon-48.png\"],[\"apple-touch-icon\",\"apple-touch-icon.png\"]].forEach(function(i){var l=document.createElement(\"link\");l.rel=i[0];l.href=b+i[1];document.head.appendChild(l)})})()</script>\n<iframe id=\"mf-demo\""
+  }
+ ]
+}
