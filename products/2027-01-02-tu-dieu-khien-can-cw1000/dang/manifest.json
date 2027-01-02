@@ -1,0 +1,13 @@
+{
+ "type": "page",
+ "update_id": 25319,
+ "status": "publish",
+ "images": [],
+ "edits": [
+  {
+   "page": 23835,
+   "find": "</div></div>\n<div class=\"pd\"><div class=\"k\">Linh kiện</div>",
+   "replace": "</div></div>\n<div class=\"pd\"><div class=\"k\">Tủ điều khiển cân</div><h3>Tủ điều khiển cân CW1000</h3><div class=\"code\">1 đến 4 đầu cân, có PLC hoặc không PLC</div><p>Mẫu tủ bán sẵn dùng đầu cân CW1000, cài đặt và hiển thị trên màn hình cảm ứng HMI.</p><ul><li>Loại 1, 2, 3 hoặc 4 đầu cân</li><li>Không PLC: đầu cân tự chạy, HMI nối trực tiếp đầu cân</li><li>Có PLC: PLC đọc đầu cân, điều khiển trình tự và ngõ ra</li><li>Cấp nguồn kiểm tra tại xưởng trước khi giao</li></ul><div class=\"acts\"><a class=\"btn btn-w\" href=\"{{link}}\">Xem chi tiết</a> <a class=\"btn btn-o\" href=\"/lien-he/\">Nhận báo giá</a></div></div>\n<div class=\"pd\"><div class=\"k\">Linh kiện</div>"
+  }
+ ]
+}
