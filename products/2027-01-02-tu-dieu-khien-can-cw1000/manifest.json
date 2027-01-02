@@ -1,0 +1,42 @@
+{
+ "type": "page",
+ "title": "Tủ điều khiển cân CW1000 từ 1 đến 4 đầu cân, có PLC hoặc không PLC",
+ "slug": "tu-dieu-khien-can-cw1000",
+ "status": "draft",
+ "featured": "f1",
+ "images": [
+  {
+   "key": "a1",
+   "id": 25311,
+   "url": "https://plcvietnam-group.com/wp-content/uploads/2027/01/tu-dieu-khien-2-can-mat-tu-hmi-weintek-dau-can-cw1000.webp"
+  },
+  {
+   "key": "a2",
+   "id": 25312,
+   "url": "https://plcvietnam-group.com/wp-content/uploads/2027/01/tu-dieu-khien-2-can-ben-trong-plc-s7-1200-relay.webp"
+  },
+  {
+   "key": "a3",
+   "id": 25313,
+   "url": "https://plcvietnam-group.com/wp-content/uploads/2027/01/tu-dieu-khien-2-can-plc-s7-1200-cm1241-sm1223.webp"
+  },
+  {
+   "key": "a4",
+   "id": 25314,
+   "url": "https://plcvietnam-group.com/wp-content/uploads/2027/01/tu-dieu-khien-2-can-sau-canh-hmi-bo-dieu-khien-can.webp"
+  },
+  {
+   "key": "f1",
+   "id": 25316,
+   "url": "https://plcvietnam-group.com/wp-content/uploads/2027/01/tu-dieu-khien-2-can-cw1000-hmi-weintek-nut-nhan.webp"
+  }
+ ],
+ "content": "<div class=\"pv\"><section class=\"pv-pb\"><div class=\"w\"><h1>Tủ điều khiển cân CW1000 từ 1 đến 4 đầu cân, có PLC hoặc không PLC</h1><div class=\"bc\"><a href=\"/\">Trang chủ</a> › <a href=\"/san-pham-plc-viet-nam/\">Sản phẩm</a> › Tủ điều khiển cân CW1000</div></div></section><section class=\"sec pv-lead\"><div class=\"w\"><div><div class=\"lb\">Tủ điều khiển cân</div><h2>Mẫu tủ bán sẵn, chọn số đầu cân và kiểu điều khiển</h2><p>PLC Việt Nam sản xuất sẵn tủ điều khiển cân dùng đầu cân CW1000 do công ty phát triển. Tủ có loại 1, 2, 3 hoặc 4 đầu cân.</p><p>Mỗi loại có 2 kiểu: có PLC và không PLC. Tủ được cấp nguồn kiểm tra tại xưởng trước khi giao.</p><div class=\"pv-facts\"><div><b>Loại</b>Mẫu tủ bán sẵn</div><div><b>Số đầu cân</b>1, 2, 3 hoặc 4 đầu cân CW1000</div><div><b>Kiểu điều khiển</b>Có PLC hoặc không PLC</div><div><b>Vận hành</b>Màn hình cảm ứng HMI, nút nhấn trên mặt tủ</div><div><b>Đầu cân</b>CW1000, 12 chế độ cân, bảo hành 12 tháng</div><div><b>Kiểm tra</b>Cấp nguồn kiểm tra tại xưởng PLC Việt Nam</div></div></div><div><div class=\"ph\" role=\"img\" aria-label=\"Mặt tủ điều khiển 2 cân có PLC: HMI Weintek 10,1 inch, nút nhấn và 2 đầu cân CW1000\" style=\"background-image:url({{a1}})\"></div></div></div></section><section class=\"sec gray pv-doc\"><div class=\"w\"><h2>Hai kiểu tủ</h2><h3>Tủ không PLC</h3><ul><li>Đầu cân CW1000 tự chạy chương trình cân.</li><li>HMI kết nối trực tiếp với đầu cân, không qua PLC.</li><li>Cài đặt thông số cân và xem khối lượng ngay trên HMI.</li></ul><h3>Tủ có PLC</h3><ul><li>PLC đọc dữ liệu đầu cân và điều khiển trình tự, nút nhấn, relay ngõ ra.</li><li>HMI kết nối PLC để vận hành, cài đặt và hiển thị.</li><li>Phù hợp khi tủ cân cần điều khiển thêm thiết bị hoặc liên động với dây chuyền.</li></ul><h2>Mẫu trong ảnh: tủ 2 đầu cân có PLC</h2><ul><li>PLC Siemens S7-1200 CPU 1212C AC/DC/RLY, mở rộng module SM 1223 DC/RLY (8 ngõ vào, 8 ngõ ra relay).</li><li>2 module truyền thông CM 1241 RS422/485.</li><li>Màn hình cảm ứng Weintek MT8106iP 10,1 inch, độ phân giải 1024 x 600, mặt trước đạt IP65.</li><li>Bộ nguồn Mean Well MDR-60-24, 24 VDC 2,5 A.</li><li>Aptomat LS LA63N C10 và C6, đế cầu chì CHINT RT28N-32X.</li><li>8 relay trung gian 24 VDC nhận tín hiệu từ ngõ ra PLC.</li><li>Mặt tủ: đèn POWER, nút START1, STOP1, START2, STOP2, SK1, SK2, công tắc xoay SW1, nút BYPASS và 2 mặt hiển thị đầu cân.</li><li>Hàng kẹp cài nhanh, dây đi trong máng, đánh số theo địa chỉ I/O của PLC.</li></ul><h2>Đầu cân CW1000</h2><p>CW1000 có 4 phiên bản: CW1000-1 (I/O cơ bản, Modbus RTU), CW1000-2 (card I/O chuyên cân đóng bao, Modbus RTU), CW1000-3 (thêm Modbus TCP/IP qua cổng Ethernet), CW1000-4 (ngõ ra analog 4–20 mA và 0–10 V). Phiên bản đầu cân chọn theo cách kết nối của tủ.</p><p>Xem thêm: <a href=\"/dau-can-cw1000-can-silo-hieu-chuan-khong-can-ta-chuan/\">đầu cân CW1000 phiên bản cân silo</a>, <a href=\"/nang-cap-tu-dong-bao-tu-dong-dau-can-cw1000-hmi-delta/\">tủ đóng bao dùng đầu cân CW1000</a>, <a href=\"/tu-van-thiet-ke-thi-cong-he-thong-can-dien-tu/\">hệ thống cân điện tử</a>.</p></div></section><section class=\"sec pv-gal\"><div class=\"w\"><div class=\"hd\"><div class=\"lb\">Hình ảnh</div><h2>Tủ 2 đầu cân có PLC tại xưởng</h2></div><div class=\"grid\"><figure><div class=\"ph\" role=\"img\" aria-label=\"Bên trong tủ: aptomat LS, cầu chì, 8 relay trung gian, PLC S7-1200 và hàng kẹp\" style=\"background-image:url({{a2}})\"></div><figcaption>Bên trong tủ: aptomat LS, cầu chì, 8 relay trung gian, PLC S7-1200 và hàng kẹp</figcaption></figure><figure><div class=\"ph\" role=\"img\" aria-label=\"PLC S7-1200 CPU 1212C, 2 module CM 1241, SM 1223 và nguồn Mean Well\" style=\"background-image:url({{a3}})\"></div><figcaption>PLC S7-1200 CPU 1212C, 2 module CM 1241, SM 1223 và nguồn Mean Well</figcaption></figure><figure><div class=\"ph\" role=\"img\" aria-label=\"Mặt sau cánh tủ: HMI Weintek MT8106iP, nút nhấn và 2 bộ điều khiển cân CW1000\" style=\"background-image:url({{a4}})\"></div><figcaption>Mặt sau cánh tủ: HMI Weintek MT8106iP, nút nhấn và 2 bộ điều khiển cân CW1000</figcaption></figure></div></div></section><section class=\"pv-cta\"><div class=\"w\"><div class=\"bx2\"><div><h2>Cần báo giá tủ điều khiển cân?</h2><p>Cho biết số đầu cân và kiểu có PLC hay không PLC để nhận báo giá.</p></div><div class=\"acts\"><a class=\"btn btn-o\" href=\"tel:0378467886\">Gọi 0378 467 886</a> <a class=\"btn btn-w\" href=\"https://zalo.me/0378467886\" target=\"_blank\" rel=\"noopener\">Chat Zalo</a></div></div></div></section></div>",
+ "meta": {
+  "_kad_post_layout": "fullwidth",
+  "_kad_post_title": "hide",
+  "_kad_post_content_style": "unboxed",
+  "_kad_post_vertical_padding": "hide",
+  "_yoast_wpseo_metadesc": "Tủ điều khiển cân bán sẵn 1 đến 4 đầu cân CW1000, có PLC hoặc không PLC, cài đặt và hiển thị trên HMI. PLC Việt Nam sản xuất, kiểm tra tại xưởng."
+ }
+}
