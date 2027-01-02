@@ -1,0 +1,41 @@
+{
+ "title": "Tủ điều khiển 2 cân dùng đầu cân CW1000, PLC S7-1200 và HMI Weintek 10,1 inch",
+ "slug": "tu-dieu-khien-2-can-dau-can-cw1000-plc-s7-1200-hmi-weintek",
+ "type": "post",
+ "status": "draft",
+ "categories": [
+  74
+ ],
+ "featured": "a1",
+ "images": [
+  {
+   "key": "a1",
+   "file": "tu-dieu-khien-2-can-mat-tu-hmi-weintek-dau-can-cw1000.webp",
+   "alt": "Mặt tủ điều khiển 2 cân với HMI Weintek 10,1 inch, nút nhấn và 2 đầu cân CW1000",
+   "title": "Mặt tủ điều khiển 2 cân dùng đầu cân CW1000"
+  },
+  {
+   "key": "a2",
+   "file": "tu-dieu-khien-2-can-ben-trong-plc-s7-1200-relay.webp",
+   "alt": "Bên trong tủ điều khiển 2 cân: aptomat LS, cầu chì, 8 relay trung gian, PLC S7-1200 và hàng kẹp",
+   "title": "Bên trong tủ điều khiển 2 cân"
+  },
+  {
+   "key": "a3",
+   "file": "tu-dieu-khien-2-can-plc-s7-1200-cm1241-sm1223.webp",
+   "alt": "PLC Siemens S7-1200 CPU 1212C với 2 module CM 1241 RS485, SM 1223 và nguồn Mean Well MDR-60-24",
+   "title": "PLC S7-1200 CPU 1212C trong tủ điều khiển 2 cân"
+  },
+  {
+   "key": "a4",
+   "file": "tu-dieu-khien-2-can-sau-canh-hmi-bo-dieu-khien-can.webp",
+   "alt": "Mặt sau cánh tủ: HMI Weintek MT8106iP, nút nhấn và 2 bộ điều khiển cân CW1000",
+   "title": "Mặt sau cánh tủ điều khiển 2 cân"
+  }
+ ],
+ "content": "<p>PLC Việt Nam vừa hoàn thiện tại xưởng một tủ điều khiển cho hệ 2 cân. Tủ dùng 2 đầu cân CW1000 do PLC Việt Nam sản xuất, PLC Siemens S7-1200 và màn hình cảm ứng Weintek 10,1 inch. Mỗi cân có nút chạy và nút dừng riêng trên mặt tủ.</p>\n<figure><img src=\"{{a1}}\" alt=\"Mặt tủ điều khiển 2 cân với HMI Weintek 10,1 inch, nút nhấn và 2 đầu cân CW1000\" title=\"Mặt tủ điều khiển 2 cân dùng đầu cân CW1000\"><figcaption>Hình 1. Mặt tủ khi cấp nguồn kiểm tra tại xưởng PLC Việt Nam.</figcaption></figure>\n\n<h2>Mặt tủ: bố trí thao tác</h2>\n<ul>\n<li><strong>Đèn POWER:</strong> báo tủ đang có nguồn.</li>\n<li><strong>Màn hình cảm ứng:</strong> Weintek MT8106iP 10,1 inch, độ phân giải 1024 x 600, mặt trước đạt IP65.</li>\n<li><strong>Nút nhấn theo từng cân:</strong> START1, STOP1 cho cân 1; START2, STOP2 cho cân 2.</li>\n<li><strong>Nút và công tắc chức năng:</strong> SK1, SK2, công tắc xoay SW1 và nút BYPASS.</li>\n<li><strong>2 mặt hiển thị đầu cân CW1000:</strong> hiển thị khối lượng, có phím Fn, trừ bì, về 0 và Enter ngay trên mặt tủ.</li>\n<li><strong>Khóa cửa tủ</strong> bằng chìa.</li>\n</ul>\n\n<h2>Bên trong tủ</h2>\n<figure><img src=\"{{a2}}\" alt=\"Bên trong tủ điều khiển 2 cân: aptomat LS, cầu chì, 8 relay trung gian, PLC S7-1200 và hàng kẹp\" title=\"Bên trong tủ điều khiển 2 cân\"><figcaption>Hình 2. Bố trí thiết bị bên trong tủ theo 3 tầng: đóng cắt và relay, PLC, hàng kẹp.</figcaption></figure>\n<ul>\n<li><strong>PLC:</strong> Siemens S7-1200 CPU 1212C AC/DC/RLY, mở rộng thêm module SM 1223 DC/RLY (8 ngõ vào, 8 ngõ ra relay).</li>\n<li><strong>Truyền thông:</strong> 2 module CM 1241 RS422/485.</li>\n<li><strong>Nguồn 24 VDC:</strong> Mean Well MDR-60-24, 24 VDC 2,5 A.</li>\n<li><strong>Đóng cắt, bảo vệ:</strong> aptomat LS LA63N C10 và C6, đế cầu chì CHINT RT28N-32X.</li>\n<li><strong>Relay trung gian:</strong> 8 relay 24 VDC (RL1 đến RL8) nhận tín hiệu từ ngõ ra PLC.</li>\n<li><strong>Hàng kẹp:</strong> loại cài nhanh, có kẹp nối đất riêng.</li>\n</ul>\n<p>Dây đi trong máng, hai đầu dây đều có đầu cos và số dây theo địa chỉ I/O của PLC. Cách đánh số này giúp kỹ thuật viên dò lỗi nhanh khi bảo trì.</p>\n<figure><img src=\"{{a3}}\" alt=\"PLC Siemens S7-1200 CPU 1212C với 2 module CM 1241 RS485, SM 1223 và nguồn Mean Well MDR-60-24\" title=\"PLC S7-1200 CPU 1212C trong tủ điều khiển 2 cân\"><figcaption>Hình 3. Cụm PLC: nguồn Mean Well, 2 module CM 1241, CPU 1212C và SM 1223.</figcaption></figure>\n\n<h2>Mặt sau cánh tủ</h2>\n<p>Màn hình Weintek, nút nhấn và 2 bộ điều khiển cân CW1000 gắn trên cánh tủ. Dây từ cánh sang thân tủ được bó gọn bằng dây rút, đủ độ dài để mở cánh không kéo căng dây.</p>\n<figure><img src=\"{{a4}}\" alt=\"Mặt sau cánh tủ: HMI Weintek MT8106iP, nút nhấn và 2 bộ điều khiển cân CW1000\" title=\"Mặt sau cánh tủ điều khiển 2 cân\"><figcaption>Hình 4. Mặt sau cánh tủ với HMI MT8106iP và 2 bộ điều khiển cân CW1000.</figcaption></figure>\n\n<h2>Đầu cân CW1000 của PLC Việt Nam</h2>\n<p>CW1000 là đầu cân do PLC Việt Nam sản xuất, có 12 chế độ cân và bảo hành 12 tháng. Đầu cân có 4 phiên bản:</p>\n<ul>\n<li><strong>CW1000-1:</strong> I/O cơ bản, Modbus RTU.</li>\n<li><strong>CW1000-2:</strong> card I/O chuyên cho cân đóng bao, Modbus RTU.</li>\n<li><strong>CW1000-3:</strong> card I/O, Modbus RTU và Modbus TCP/IP qua cổng Ethernet.</li>\n<li><strong>CW1000-4:</strong> ngõ ra analog 4–20 mA và 0–10 V.</li>\n</ul>\n<p>Trong tủ này, 2 module CM 1241 RS485 cho phép PLC đọc dữ liệu từ 2 đầu cân qua Modbus RTU. Xem thêm <a href=\"/dau-can-cw1000-can-silo-hieu-chuan-khong-can-ta-chuan/\">đầu cân CW1000 phiên bản cân silo</a> và dự án <a href=\"/nang-cap-tu-dong-bao-tu-dong-dau-can-cw1000-hmi-delta/\">nâng cấp tủ đóng bao dùng đầu cân CW1000</a>.</p>\n\n<h2>Đặt làm tủ điều khiển cân</h2>\n<p>PLC Việt Nam nhận thiết kế, đấu nối và lập trình tủ điều khiển cân theo số cân, số nút nhấn và kiểu kết nối của từng dây chuyền. Tủ được cấp nguồn kiểm tra tại xưởng trước khi giao.</p>\n<p>Liên hệ tư vấn: <a href=\"tel:0378467886\">0378 467 886</a> hoặc <a href=\"https://zalo.me/0378467886\">Zalo 0378 467 886</a>.</p>",
+ "excerpt": "Tủ điều khiển 2 cân do PLC Việt Nam hoàn thiện tại xưởng: 2 đầu cân CW1000, PLC Siemens S7-1200 CPU 1212C, HMI Weintek MT8106iP 10,1 inch, nút chạy dừng riêng từng cân.",
+ "meta": {
+  "_yoast_wpseo_metadesc": "Tủ điều khiển 2 cân dùng đầu cân CW1000, PLC Siemens S7-1200 CPU 1212C, HMI Weintek 10,1 inch, nút chạy dừng riêng từng cân. PLC Việt Nam sản xuất."
+ }
+}
